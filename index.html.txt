@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Vinicius Franco</title>
+
+    <!-- Arquivo CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- MENU -->
+    <header>
+        <nav>
+            <a href="#sobre">Sobre</a>
+            <a href="#formacao">Formação</a>
+            <a href="#portfolio">Portfólio</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <!-- SOBRE MIM -->
+    <section id="sobre">
+
+        <h1>Sobre Mim</h1>
+
+        <img src="img/foto.jpg" alt="Minha foto">
+
+        <p>
+            Meu nome é Vinicius Franco. Sou apaixonado por tecnologia,
+            programação e carros antigos, principalmente Volkswagen Gol G2.
+            Atualmente estudo desenvolvimento web e busco evoluir minhas
+            habilidades na área da tecnologia.
+        </p>
+
+    </section>
+
+    <!-- FORMAÇÃO -->
+    <section id="formacao">
+
+        <h1>Formação</h1>
+
+        <ul>
+            <li>Cursando Análise e Desenvolvimento de Sistemas</li>
+            <li>Curso de HTML, CSS e JavaScript</li>
+            <li>Conhecimento básico em Cybersecurity</li>
+            <li>Português nativo</li>
+            <li>Inglês básico</li>
+        </ul>
+
+    </section>
+
+    <!-- PORTFÓLIO -->
+    <section id="portfolio">
+
+        <h1>Portfólio</h1>
+
+        <div class="card">
+            <h3>Projeto Loja Gamer</h3>
+            <p>Projeto fictício desenvolvido utilizando HTML e CSS.</p>
+        </div>
+
+        <div class="card">
+            <h3>Projeto Página Automotiva</h3>
+            <p>Site sobre customização de carros antigos.</p>
+        </div>
+
+        <div class="card">
+            <h3>Projeto Cybersecurity</h3>
+            <p>Mapeamento de rede corporativa em ambiente Docker.</p>
+        </div>
+
+    </section>
+
+</html>
